@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation Menu</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>José Patrón</h1>
+        <p>The Best Full Stack Developer</p>
+    </header>    
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <a href="#home" class="nav-logo">Portfolio</a>
+        <ul class="nav-menu" id="navMenu">
+            <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+            <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+            <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+        <button id="myButton">Contact</button>
+    </nav>
+     <main id="home">
+        
+        <section id="about">
+            <h2>About me</h2>
+            <p>I'm José Patrón, a full-stack developer passionate about creating accessible and modern web experiences. Specializing in semantic HTML, CSS Grid/Flexbox, and advanced JavaScript, I focus on WCAG accessibility and SEO best practices to maximize usability and visibility.</p>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <!-- Filter buttons -->
+            <div class="projects-filters" aria-label="Filter projects">
+              <button data-filter="all" class="filter-btn is-active">All</button>
+              <button data-filter="web">Web</button>
+              <button data-filter="mobile">Mobile</button>
+            </div>            
+            <div class="projects-grid">
+            <article class="project-card" data-category="web">
+                <figure>
+                    <img src="proj1.jpg" 
+                         alt="Screenshot of the Responsive E-commerce Project"
+                         class="project-img"
+                         data-lightbox-src="proj1-large.jpg">
+                    <figcaption>Responsive E-commerce Project - Modern store with adaptable design and functional shopping cart.</figcaption>
+                </figure>
+                <h3>Responsive Online Store</h3>
+                <p>Complete e-commerce development with semantic HTML, CSS Grid and JavaScript for shopping cart management.</p>
+            </article>
+            <article class="project-card" data-category="mobile">
+                <figure>
+                    <img src="proj2.jpg" 
+                         alt="Screenshot of the Interactive Dashboard"
+                         class="project-img"
+                         data-lightbox-src="proj2-large.jpg">
+                    <figcaption>Interactive Dashboard - Administrative panel with dynamic charts.</figcaption>
+                </figure>
+                <h3>Mobile Dashboard</h3>
+                <p>Analysis application with fetch API, Chart.js and accessible design for multiple devices.</p>
+            </article>
+            </div>
+        </section>
+        <div class="lightbox" id="project-lightbox"
+             aria-hidden="true"
+             role="dialog"
+             aria-modal="true">
+          <div class="lightbox-backdrop" data-lightbox-close></div>
+          <div class="lightbox-content">
+            <button class="lightbox-close" type="button" data-lightbox-close>&times;</button>
+            <img src="" alt="" id="lightbox-image">
+            <p id="lightbox-caption"></p>
+          </div>
+        </div>
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>HTML5 semantic and WCAG 2.1 AA accessibility</li>
+                <li>CSS3 (Grid, Flexbox, Animations, Responsive Design)</li>
+                <li>JavaScript ES6+ (Async/Await, DOM, Fetch API)</li>
+                <li>React.js and modern frameworks</li>
+                <li>Git and version control</li>
+                <li>SEO on-page and performance optimization</li>
+                <li>Testing (Jest, Cypress)</li>
+            </ul>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 José Patrón. All rights reserved. | Lima, Perú</p>
+    </footer>   
+    <script src="script.js"></script>
+</body>
+</html>

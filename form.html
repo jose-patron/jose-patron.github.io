@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form</title>
+    <link rel="stylesheet" href="stylesform.css">
+</head>
+<body>
+    <main class="container">
+        <form id="contactForm" novalidate>
+            <h1>Contact Information</h1>
+            <div class="form-group">
+                <label for="firstName">First Name <span class="required">*</span></label>
+                <input type="text" id="firstName" name="firstName" required aria-describedby="firstNameError" placeholder="Jane">
+                <span id="firstNameError" class="error" role="alert" aria-live="polite"></span>
+            </div>
+            
+            <div class="form-group">
+                <label for="lastName">Last Name <span class="required">*</span></label>
+                <input type="text" id="lastName" name="lastName" required aria-describedby="lastNameError" placeholder="Doe">
+                <span id="lastNameError" class="error" role="alert" aria-live="polite"></span>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email Address <span class="required">*</span></label>
+                <input type="email" id="email" name="email" required aria-describedby="emailError" placeholder="jane.doe@example.com">
+                <span id="emailError" class="error" role="alert" aria-live="polite"></span>
+            </div>
+            
+            <div class="form-group">
+                <label for="phone">Phone Number <span class="required">*</span></label>
+                <input type="tel" id="phone" name="phone" required aria-describedby="phoneError" placeholder="+1 (555) 123-4567">
+                <span id="phoneError" class="error" role="alert" aria-live="polite"></span>
+            </div>
+            
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" aria-describedby="messageError"></textarea>
+                <span id="messageError" class="error" role="alert" aria-live="polite"></span>
+            </div>
+            
+            <button type="submit" id="submitBtn" disabled>Send Message</button>
+        </form>
+        
+        <div id="successMessage" class="success" role="alert" aria-live="polite" style="display: none;">
+            Thank you! Your message has been sent successfully.
+        </div>
+    </main>
+    <script src="scriptform.js"></script>
+</body>
+</html>
